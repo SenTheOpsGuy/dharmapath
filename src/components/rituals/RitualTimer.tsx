@@ -1,7 +1,7 @@
 import { HTMLAttributes } from 'react';
 import { clsx } from 'clsx';
 import { Play, Pause, RotateCcw } from 'lucide-react';
-import { useTimer, UseTimerOptions } from '../../hooks/useTimer';
+import { useTimer, type UseTimerOptions } from '../../hooks/useTimer';
 import Button from '../ui/Button';
 import { CircularProgress } from '../ui/Progress';
 
