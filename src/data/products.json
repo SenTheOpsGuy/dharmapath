@@ -1,0 +1,102 @@
+[
+  {
+    "product_id": "prod_001",
+    "name": "Tulsi/Rudraksha Mala",
+    "description": "108-bead prayer mala for Japa meditation and mantra chanting. Made from sacred Tulsi or Rudraksha beads.",
+    "category": "meditation",
+    "image": "/images/mala-beads.jpg",
+    "ritual_ids": ["ritual_001"],
+    "points_value": 50,
+    "difficulty": "beginner"
+  },
+  {
+    "product_id": "prod_002",
+    "name": "Puja Thali Set",
+    "description": "Complete brass thali set with diya, bell, incense holder, and sacred offerings for daily morning puja.",
+    "category": "worship",
+    "image": "/images/puja-thali.jpg",
+    "ritual_ids": ["ritual_002"],
+    "points_value": 75,
+    "difficulty": "beginner"
+  },
+  {
+    "product_id": "prod_003",
+    "name": "Sacred Diyas",
+    "description": "Traditional terracotta oil lamps for Deepam lighting ritual at sunrise and sunset.",
+    "category": "lighting",
+    "image": "/images/diyas.jpg",
+    "ritual_ids": ["ritual_003"],
+    "points_value": 40,
+    "difficulty": "beginner"
+  },
+  {
+    "product_id": "prod_004",
+    "name": "Agnihotra Kit",
+    "description": "Copper pyramid fire offering kit for performing Vedic Agnihotra ritual at sunrise and sunset.",
+    "category": "fire-ritual",
+    "image": "/images/agnihotra-kit.jpg",
+    "ritual_ids": ["ritual_004"],
+    "points_value": 100,
+    "difficulty": "advanced"
+  },
+  {
+    "product_id": "prod_005",
+    "name": "Incense & Dhoop Set",
+    "description": "Premium incense sticks and dhoop cones for meditation preparation and sacred space purification.",
+    "category": "aromatherapy",
+    "image": "/images/incense.jpg",
+    "ritual_ids": ["ritual_005"],
+    "points_value": 30,
+    "difficulty": "beginner"
+  },
+  {
+    "product_id": "prod_006",
+    "name": "Shri Yantra",
+    "description": "Sacred geometric yantra for placement, energization, and daily meditation practice.",
+    "category": "yantra",
+    "image": "/images/shri-yantra.jpg",
+    "ritual_ids": ["ritual_006"],
+    "points_value": 80,
+    "difficulty": "intermediate"
+  },
+  {
+    "product_id": "prod_007",
+    "name": "Bhagavad Gita",
+    "description": "Sacred scripture for daily verse reading, contemplation, and spiritual study.",
+    "category": "scripture",
+    "image": "/images/bhagavad-gita.jpg",
+    "ritual_ids": ["ritual_007"],
+    "points_value": 60,
+    "difficulty": "intermediate"
+  },
+  {
+    "product_id": "prod_008",
+    "name": "Temple Bell",
+    "description": "Traditional brass bell for bhakti practice and creating sacred sound vibrations.",
+    "category": "worship",
+    "image": "/images/temple-bell.jpg",
+    "ritual_ids": ["ritual_008"],
+    "points_value": 35,
+    "difficulty": "beginner"
+  },
+  {
+    "product_id": "prod_009",
+    "name": "Copper Kalash",
+    "description": "Sacred copper vessel for water offering ritual and energized water preparation.",
+    "category": "worship",
+    "image": "/images/copper-kalash.jpg",
+    "ritual_ids": ["ritual_009"],
+    "points_value": 55,
+    "difficulty": "beginner"
+  },
+  {
+    "product_id": "prod_010",
+    "name": "Meditation Mat",
+    "description": "Premium yoga mat with sacred mandala design for daily yoga and pranayama practice.",
+    "category": "yoga",
+    "image": "/images/meditation-mat.jpg",
+    "ritual_ids": ["ritual_010"],
+    "points_value": 70,
+    "difficulty": "intermediate"
+  }
+]

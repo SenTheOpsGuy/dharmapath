@@ -1,0 +1,682 @@
+[
+  {
+    "ritual_id": "ritual_001",
+    "product_id": "prod_001",
+    "title": "108 Japa Chanting",
+    "description": "Complete 108 repetitions of your chosen mantra using the mala beads. Each bead represents one recitation.",
+    "objective": "Achieve mental focus and spiritual connection through repetitive mantra meditation",
+    "trigger": {
+      "type": "manual"
+    },
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Prepare Your Space",
+        "description": "Find a quiet, clean space. Sit comfortably in a cross-legged position or on a chair with feet flat on the ground.",
+        "duration": 2,
+        "required": true
+      },
+      {
+        "step_number": 2,
+        "title": "Hold the Mala",
+        "description": "Hold the mala in your right hand, draped over your middle finger. Use your thumb to count each bead.",
+        "duration": 1,
+        "required": true
+      },
+      {
+        "step_number": 3,
+        "title": "Set Your Intention",
+        "description": "Close your eyes, take three deep breaths, and set a clear intention for your practice.",
+        "duration": 2,
+        "required": true
+      },
+      {
+        "step_number": 4,
+        "title": "Begin Japa",
+        "description": "Recite your mantra with each bead. Complete all 108 beads without crossing the guru bead.",
+        "duration": 20,
+        "audio": "gayatri_mantra",
+        "required": true
+      },
+      {
+        "step_number": 5,
+        "title": "Silent Meditation",
+        "description": "After completing 108 repetitions, sit in silence for a few moments to absorb the vibrations.",
+        "duration": 5,
+        "required": false
+      }
+    ],
+    "assets": {
+      "audio": ["gayatri_mantra", "om_chanting", "mahamrityunjaya"],
+      "visual": "/images/mala-meditation.jpg"
+    },
+    "reward_points": 50,
+    "completion_message": "🙏 Excellent! You have completed 108 Japa. Your devotion earns you 50 Punya Points!",
+    "notification_text": "Time for your daily Japa meditation 🕉️",
+    "duration": 30,
+    "difficulty": "beginner",
+    "frequency": "daily"
+  },
+  {
+    "ritual_id": "ritual_002",
+    "product_id": "prod_002",
+    "title": "Daily Morning Puja",
+    "description": "Traditional morning worship ritual with offerings to your chosen deity.",
+    "objective": "Begin your day with devotion and gratitude through sacred worship",
+    "trigger": {
+      "type": "time",
+      "time": "06:00"
+    },
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Cleanse Yourself",
+        "description": "Take a bath or wash your hands and face. Wear clean, preferably light-colored clothes.",
+        "duration": 10,
+        "required": true
+      },
+      {
+        "step_number": 2,
+        "title": "Prepare the Altar",
+        "description": "Clean the puja area, arrange the thali with all items: diya, incense, flowers, and offerings.",
+        "duration": 5,
+        "required": true
+      },
+      {
+        "step_number": 3,
+        "title": "Light the Diya",
+        "description": "Light the oil lamp while chanting 'Om' three times. Ring the bell to invoke divine presence.",
+        "duration": 2,
+        "audio": "temple_bell",
+        "required": true
+      },
+      {
+        "step_number": 4,
+        "title": "Offer Flowers",
+        "description": "Offer fresh flowers to the deity while chanting mantras or prayers of your tradition.",
+        "duration": 3,
+        "required": true
+      },
+      {
+        "step_number": 5,
+        "title": "Arati",
+        "description": "Perform arati by circling the lit diya in front of the deity in a clockwise direction.",
+        "duration": 5,
+        "audio": "om_chanting",
+        "required": true
+      },
+      {
+        "step_number": 6,
+        "title": "Offer Prasad",
+        "description": "Offer food items (fruit, sweets) to the deity, then distribute as prasad.",
+        "duration": 3,
+        "required": false
+      },
+      {
+        "step_number": 7,
+        "title": "Silent Prayer",
+        "description": "Conclude with a moment of silent gratitude and prayer for the day ahead.",
+        "duration": 2,
+        "required": true
+      }
+    ],
+    "assets": {
+      "audio": ["temple_bell", "om_chanting"],
+      "visual": "/images/morning-puja.jpg"
+    },
+    "reward_points": 75,
+    "completion_message": "✨ Divine blessings received! Your morning puja earns you 75 Punya Points!",
+    "notification_text": "Morning Puja time - Begin your day with devotion 🪔",
+    "duration": 30,
+    "difficulty": "beginner",
+    "frequency": "daily"
+  },
+  {
+    "ritual_id": "ritual_003",
+    "product_id": "prod_003",
+    "title": "Deepam Lighting",
+    "description": "Light sacred lamps at sunrise and sunset to invoke divine light and dispel darkness.",
+    "objective": "Honor the transitions of day and night through the sacred act of lighting",
+    "trigger": {
+      "type": "time",
+      "time": "sunrise"
+    },
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Prepare the Diyas",
+        "description": "Fill the terracotta diyas with oil or ghee and place cotton wicks properly.",
+        "duration": 3,
+        "required": true
+      },
+      {
+        "step_number": 2,
+        "title": "Find Sacred Space",
+        "description": "Place diyas in your home altar, entrance, or a clean elevated space facing east (sunrise) or west (sunset).",
+        "duration": 2,
+        "required": true
+      },
+      {
+        "step_number": 3,
+        "title": "Light with Intention",
+        "description": "Light each diya while chanting 'Om Jyoti Swarupaya Namaha' (Salutations to the form of light).",
+        "duration": 2,
+        "audio": "deepam_mantra",
+        "required": true
+      },
+      {
+        "step_number": 4,
+        "title": "Circumambulate",
+        "description": "Walk clockwise around the lit diyas three times while maintaining focus.",
+        "duration": 3,
+        "required": false
+      },
+      {
+        "step_number": 5,
+        "title": "Meditation on Light",
+        "description": "Sit before the flame and meditate on its symbolic meaning - dispelling inner darkness.",
+        "duration": 5,
+        "required": true
+      }
+    ],
+    "assets": {
+      "audio": ["deepam_mantra", "om_chanting"],
+      "visual": "/images/diya-lighting.jpg"
+    },
+    "reward_points": 40,
+    "completion_message": "🪔 Light illuminates darkness! You have earned 40 Punya Points!",
+    "notification_text": "Time to light the sacred Deepam 🔥",
+    "duration": 15,
+    "difficulty": "beginner",
+    "frequency": "twice-daily"
+  },
+  {
+    "ritual_id": "ritual_004",
+    "product_id": "prod_004",
+    "title": "Agnihotra Fire Offering",
+    "description": "Ancient Vedic fire ritual performed at exact sunrise and sunset times for purification and healing.",
+    "objective": "Purify the atmosphere and create healing vibrations through sacred fire ceremony",
+    "trigger": {
+      "type": "time",
+      "time": "sunrise"
+    },
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Prepare Materials",
+        "description": "Gather dried cow dung cakes, ghee, unbroken rice grains, and the copper pyramid.",
+        "duration": 5,
+        "required": true
+      },
+      {
+        "step_number": 2,
+        "title": "Set Up Pyramid",
+        "description": "Place the copper pyramid facing east. Create a base fire with cow dung cakes.",
+        "duration": 5,
+        "required": true
+      },
+      {
+        "step_number": 3,
+        "title": "Wait for Exact Time",
+        "description": "Begin the ceremony at the exact moment of sunrise/sunset (check your local astronomical time).",
+        "duration": 5,
+        "required": true
+      },
+      {
+        "step_number": 4,
+        "title": "Light the Fire",
+        "description": "Light the fire and add more fuel until you have a strong, steady flame in the pyramid.",
+        "duration": 3,
+        "required": true
+      },
+      {
+        "step_number": 5,
+        "title": "First Offering",
+        "description": "At sunrise, chant 'Suryaya Swaha, Suryaya Idam Na Mama' while offering rice mixed with ghee into the fire.",
+        "duration": 2,
+        "audio": "agnihotra_mantra",
+        "required": true
+      },
+      {
+        "step_number": 6,
+        "title": "Second Offering",
+        "description": "Chant 'Prajapataye Swaha, Prajapataye Idam Na Mama' while making the second offering.",
+        "duration": 2,
+        "audio": "agnihotra_mantra",
+        "required": true
+      },
+      {
+        "step_number": 7,
+        "title": "Maintain Fire",
+        "description": "Let the fire burn completely. Sit in meditation absorbing the healing vibrations.",
+        "duration": 10,
+        "required": true
+      },
+      {
+        "step_number": 8,
+        "title": "Collect Ash",
+        "description": "After cooling, collect the sacred ash (vibhuti) for medicinal and spiritual use.",
+        "duration": 3,
+        "required": false
+      }
+    ],
+    "assets": {
+      "audio": ["agnihotra_mantra", "fire_crackling"],
+      "visual": "/images/agnihotra-ritual.jpg"
+    },
+    "reward_points": 100,
+    "completion_message": "🔥 Sacred fire offering complete! Ancient wisdom brings you 100 Punya Points!",
+    "notification_text": "Agnihotra time approaches - Prepare for fire ceremony ☀️",
+    "duration": 35,
+    "difficulty": "advanced",
+    "frequency": "twice-daily"
+  },
+  {
+    "ritual_id": "ritual_005",
+    "product_id": "prod_005",
+    "title": "Meditation Preparation",
+    "description": "Prepare your meditation space by lighting incense and setting the sacred atmosphere.",
+    "objective": "Create an optimal environment for deep meditation through aromatherapy and intention",
+    "trigger": {
+      "type": "manual"
+    },
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Clean the Space",
+        "description": "Physically clean your meditation area. Remove clutter and create spaciousness.",
+        "duration": 5,
+        "required": true
+      },
+      {
+        "step_number": 2,
+        "title": "Choose Your Incense",
+        "description": "Select incense based on your intention: sandalwood (peace), lavender (calm), sage (purification).",
+        "duration": 2,
+        "required": true
+      },
+      {
+        "step_number": 3,
+        "title": "Light with Prayer",
+        "description": "Light the incense while offering a prayer or setting an intention for your practice.",
+        "duration": 2,
+        "audio": "om_chanting",
+        "required": true
+      },
+      {
+        "step_number": 4,
+        "title": "Spread the Smoke",
+        "description": "Walk around the space with the incense, allowing smoke to purify the area.",
+        "duration": 3,
+        "required": true
+      },
+      {
+        "step_number": 5,
+        "title": "Begin Meditation",
+        "description": "Place the incense in a holder, sit comfortably, and begin your meditation practice.",
+        "duration": 20,
+        "audio": "meditation_ambient",
+        "required": true
+      }
+    ],
+    "assets": {
+      "audio": ["om_chanting", "meditation_ambient"],
+      "visual": "/images/incense-meditation.jpg"
+    },
+    "reward_points": 30,
+    "completion_message": "🧘 Space purified, mind clarified! You earned 30 Punya Points!",
+    "notification_text": "Time for meditation preparation 🌿",
+    "duration": 32,
+    "difficulty": "beginner",
+    "frequency": "daily"
+  },
+  {
+    "ritual_id": "ritual_006",
+    "product_id": "prod_006",
+    "title": "Yantra Activation & Meditation",
+    "description": "Energize and meditate upon the sacred Shri Yantra for prosperity and spiritual awakening.",
+    "objective": "Activate the geometric power of the yantra and absorb its divine energy",
+    "trigger": {
+      "type": "manual"
+    },
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Purify the Yantra",
+        "description": "Wash the yantra with water or milk, then dry it. Place it on a clean red cloth.",
+        "duration": 5,
+        "required": true
+      },
+      {
+        "step_number": 2,
+        "title": "Directional Placement",
+        "description": "Place the yantra facing east on your altar or meditation space at eye level when seated.",
+        "duration": 2,
+        "required": true
+      },
+      {
+        "step_number": 3,
+        "title": "Apply Sacred Offerings",
+        "description": "Apply kumkum (red powder) to the central bindu point and offer flowers around it.",
+        "duration": 3,
+        "required": true
+      },
+      {
+        "step_number": 4,
+        "title": "Light a Lamp",
+        "description": "Light a ghee lamp or candle in front of the yantra to activate its energy.",
+        "duration": 2,
+        "required": true
+      },
+      {
+        "step_number": 5,
+        "title": "Chant Activation Mantra",
+        "description": "Chant 'Om Shreem Hreem Shreem Kamale Kamalalaye Praseed Praseed' 108 times.",
+        "duration": 15,
+        "audio": "shri_yantra_mantra",
+        "required": true
+      },
+      {
+        "step_number": 6,
+        "title": "Geometric Meditation",
+        "description": "Focus on the central bindu, gradually expanding awareness to encompass the entire geometric pattern.",
+        "duration": 15,
+        "audio": "meditation_ambient",
+        "required": true
+      }
+    ],
+    "assets": {
+      "audio": ["shri_yantra_mantra", "meditation_ambient"],
+      "visual": "/images/shri-yantra-meditation.jpg"
+    },
+    "reward_points": 80,
+    "completion_message": "🔺 Sacred geometry activated! Divine abundance flows - 80 Punya Points earned!",
+    "notification_text": "Time for Yantra meditation and activation 🕉️",
+    "duration": 42,
+    "difficulty": "intermediate",
+    "frequency": "daily"
+  },
+  {
+    "ritual_id": "ritual_007",
+    "product_id": "prod_007",
+    "title": "Daily Gita Reading",
+    "description": "Read and contemplate one verse from the Bhagavad Gita each day for spiritual wisdom.",
+    "objective": "Absorb timeless spiritual teachings and apply them to daily life",
+    "trigger": {
+      "type": "time",
+      "time": "07:00"
+    },
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Prepare Your Mind",
+        "description": "Sit in a clean space with the Gita. Light a lamp or candle to honor the sacred text.",
+        "duration": 3,
+        "required": true
+      },
+      {
+        "step_number": 2,
+        "title": "Open with Prayer",
+        "description": "Chant 'Om Parthaya Pratibodhitam Bhagavata Narayanena Swayam' to invoke blessings.",
+        "duration": 2,
+        "audio": "gita_invocation",
+        "required": true
+      },
+      {
+        "step_number": 3,
+        "title": "Read the Verse",
+        "description": "Read today's verse slowly in Sanskrit (if possible) and then in your language.",
+        "duration": 5,
+        "required": true
+      },
+      {
+        "step_number": 4,
+        "title": "Read Commentary",
+        "description": "Read the commentary to understand the deeper meaning and context of the verse.",
+        "duration": 10,
+        "required": true
+      },
+      {
+        "step_number": 5,
+        "title": "Contemplate",
+        "description": "Close your eyes and reflect on how this teaching applies to your current life situation.",
+        "duration": 10,
+        "required": true
+      },
+      {
+        "step_number": 6,
+        "title": "Journal Insights",
+        "description": "Write down any insights, questions, or commitments inspired by the verse.",
+        "duration": 5,
+        "required": false
+      }
+    ],
+    "assets": {
+      "audio": ["gita_invocation"],
+      "visual": "/images/gita-reading.jpg"
+    },
+    "reward_points": 60,
+    "completion_message": "📖 Wisdom absorbed! Knowledge illuminates your path - 60 Punya Points!",
+    "notification_text": "Time for your daily Gita reading 📚",
+    "duration": 35,
+    "difficulty": "intermediate",
+    "frequency": "daily"
+  },
+  {
+    "ritual_id": "ritual_008",
+    "product_id": "prod_008",
+    "title": "Bhakti Bell Offering",
+    "description": "Ring the temple bell to invoke divine presence and create sacred sound vibrations.",
+    "objective": "Create devotional atmosphere through the purifying sound of the sacred bell",
+    "trigger": {
+      "type": "manual"
+    },
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Position the Bell",
+        "description": "Hang or hold the bell at your home altar or sacred space. Ensure it can ring freely.",
+        "duration": 2,
+        "required": true
+      },
+      {
+        "step_number": 2,
+        "title": "Set Intention",
+        "description": "Close your eyes and set an intention to invoke divine presence and purify the space.",
+        "duration": 2,
+        "required": true
+      },
+      {
+        "step_number": 3,
+        "title": "First Ring",
+        "description": "Ring the bell three times to mark the beginning of your sacred practice.",
+        "duration": 1,
+        "audio": "temple_bell",
+        "required": true
+      },
+      {
+        "step_number": 4,
+        "title": "Devotional Practice",
+        "description": "Perform your chosen devotional practice - puja, arati, or prayer.",
+        "duration": 10,
+        "required": true
+      },
+      {
+        "step_number": 5,
+        "title": "Concluding Rings",
+        "description": "Ring the bell again to conclude, dispersing blessings in all directions.",
+        "duration": 1,
+        "audio": "temple_bell",
+        "required": true
+      }
+    ],
+    "assets": {
+      "audio": ["temple_bell"],
+      "visual": "/images/temple-bell-ritual.jpg"
+    },
+    "reward_points": 35,
+    "completion_message": "🔔 Sacred sound reverberates! Divine presence invoked - 35 Punya Points!",
+    "notification_text": "Time for bell offering and devotion 🙏",
+    "duration": 16,
+    "difficulty": "beginner",
+    "frequency": "daily"
+  },
+  {
+    "ritual_id": "ritual_009",
+    "product_id": "prod_009",
+    "title": "Water Offering Ritual",
+    "description": "Offer sacred water stored in copper kalash to deities and create energized water for health.",
+    "objective": "Harness the purifying properties of copper-stored water for spiritual and physical wellness",
+    "trigger": {
+      "type": "time",
+      "time": "06:00"
+    },
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Prepare the Kalash",
+        "description": "Clean the copper kalash thoroughly. Fill it with fresh water the night before.",
+        "duration": 5,
+        "required": true
+      },
+      {
+        "step_number": 2,
+        "title": "Morning Retrieval",
+        "description": "In the morning, retrieve the kalash. The water has been energized by copper overnight.",
+        "duration": 2,
+        "required": true
+      },
+      {
+        "step_number": 3,
+        "title": "Decorate Kalash",
+        "description": "Tie a sacred thread around the neck. Place mango leaves and a coconut on top (for special occasions).",
+        "duration": 3,
+        "required": false
+      },
+      {
+        "step_number": 4,
+        "title": "Offer to Deity",
+        "description": "Pour water from kalash to wash the deity's feet or offer it at the altar.",
+        "duration": 5,
+        "audio": "water_mantra",
+        "required": true
+      },
+      {
+        "step_number": 5,
+        "title": "Sun Energization",
+        "description": "Hold remaining water towards the rising sun, chanting 'Om Suryaya Namaha' 12 times.",
+        "duration": 3,
+        "audio": "surya_mantra",
+        "required": true
+      },
+      {
+        "step_number": 6,
+        "title": "Consume as Prasad",
+        "description": "Drink the energized water as prasad. It carries healing and spiritual properties.",
+        "duration": 2,
+        "required": true
+      }
+    ],
+    "assets": {
+      "audio": ["water_mantra", "surya_mantra", "water_flowing"],
+      "visual": "/images/kalash-ritual.jpg"
+    },
+    "reward_points": 55,
+    "completion_message": "💧 Sacred waters blessed! Purity flows through you - 55 Punya Points!",
+    "notification_text": "Time for water offering ritual 🏺",
+    "duration": 20,
+    "difficulty": "beginner",
+    "frequency": "daily"
+  },
+  {
+    "ritual_id": "ritual_010",
+    "product_id": "prod_010",
+    "title": "Yoga & Pranayama Practice",
+    "description": "Complete yoga asana sequence followed by pranayama breathing exercises on your meditation mat.",
+    "objective": "Unite body, breath, and mind through systematic yoga practice",
+    "trigger": {
+      "type": "time",
+      "time": "06:30"
+    },
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Prepare the Mat",
+        "description": "Unroll your meditation mat in a clean, quiet space. Face east if possible.",
+        "duration": 2,
+        "required": true
+      },
+      {
+        "step_number": 2,
+        "title": "Opening Prayer",
+        "description": "Sit in Sukhasana (easy pose). Chant 'Om' three times to begin practice.",
+        "duration": 2,
+        "audio": "om_chanting",
+        "required": true
+      },
+      {
+        "step_number": 3,
+        "title": "Warm-Up",
+        "description": "Perform gentle neck rolls, shoulder rotations, and spinal twists to prepare the body.",
+        "duration": 5,
+        "required": true
+      },
+      {
+        "step_number": 4,
+        "title": "Sun Salutations",
+        "description": "Perform 12 rounds of Surya Namaskar (Sun Salutation) with synchronized breathing.",
+        "duration": 15,
+        "audio": "surya_namaskar_count",
+        "required": true
+      },
+      {
+        "step_number": 5,
+        "title": "Standing Asanas",
+        "description": "Practice standing poses: Warrior I, II, Triangle pose, and Tree pose. Hold each for 5 breaths.",
+        "duration": 10,
+        "required": true
+      },
+      {
+        "step_number": 6,
+        "title": "Seated Asanas",
+        "description": "Perform seated forward bend, butterfly pose, and spinal twist. Focus on breath.",
+        "duration": 8,
+        "required": true
+      },
+      {
+        "step_number": 7,
+        "title": "Pranayama",
+        "description": "Sit in Padmasana. Practice Anulom Vilom (alternate nostril breathing) for 10 minutes.",
+        "duration": 10,
+        "audio": "pranayama_guide",
+        "required": true
+      },
+      {
+        "step_number": 8,
+        "title": "Shavasana",
+        "description": "Lie in corpse pose for final relaxation. Allow complete surrender and integration.",
+        "duration": 10,
+        "audio": "meditation_ambient",
+        "required": true
+      },
+      {
+        "step_number": 9,
+        "title": "Closing",
+        "description": "Roll to your right side, sit up slowly. Chant 'Om Shanti Shanti Shanti' to close.",
+        "duration": 2,
+        "audio": "om_chanting",
+        "required": true
+      }
+    ],
+    "assets": {
+      "audio": ["om_chanting", "surya_namaskar_count", "pranayama_guide", "meditation_ambient"],
+      "visual": "/images/yoga-practice.jpg"
+    },
+    "reward_points": 70,
+    "completion_message": "🧘 Body aligned, breath controlled, mind peaceful! 70 Punya Points earned!",
+    "notification_text": "Time for your yoga and pranayama practice 🕉️",
+    "duration": 64,
+    "difficulty": "intermediate",
+    "frequency": "daily"
+  }
+]
