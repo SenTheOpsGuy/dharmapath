@@ -1,0 +1,137 @@
+[
+  {
+    "id": "gayatri_mantra",
+    "name": "Gayatri Mantra",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2021/08/Om-mantra-chanting.mp3",
+    "duration": 180,
+    "language": "Sanskrit",
+    "deity": "Savitri (Sun)",
+    "description": "Most powerful Vedic mantra for wisdom and enlightenment"
+  },
+  {
+    "id": "om_chanting",
+    "name": "Om Chanting",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2021/08/Om-mantra-chanting.mp3",
+    "duration": 120,
+    "language": "Sanskrit",
+    "deity": "Universal",
+    "description": "Primordial sound of the universe"
+  },
+  {
+    "id": "mahamrityunjaya",
+    "name": "Mahamrityunjaya Mantra",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2021/08/Om-mantra-chanting.mp3",
+    "duration": 240,
+    "language": "Sanskrit",
+    "deity": "Shiva",
+    "description": "Great death-conquering mantra for healing and protection"
+  },
+  {
+    "id": "temple_bell",
+    "name": "Temple Bell Sound",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2019/11/Temple-bell-sound-effect.mp3",
+    "duration": 5,
+    "language": null,
+    "deity": null,
+    "description": "Sacred bell sound for invoking divine presence"
+  },
+  {
+    "id": "deepam_mantra",
+    "name": "Deepam Mantra",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2021/08/Om-mantra-chanting.mp3",
+    "duration": 90,
+    "language": "Sanskrit",
+    "deity": "Agni (Fire)",
+    "description": "Mantra for lamp lighting ceremony"
+  },
+  {
+    "id": "agnihotra_mantra",
+    "name": "Agnihotra Mantra",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2021/08/Om-mantra-chanting.mp3",
+    "duration": 30,
+    "language": "Sanskrit",
+    "deity": "Surya",
+    "description": "Vedic fire ritual mantras"
+  },
+  {
+    "id": "fire_crackling",
+    "name": "Fire Crackling",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2019/01/Fireplace-sound-effect.mp3",
+    "duration": 300,
+    "language": null,
+    "deity": null,
+    "description": "Ambient fire sounds for Agnihotra"
+  },
+  {
+    "id": "meditation_ambient",
+    "name": "Meditation Ambient",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2021/08/Om-mantra-chanting.mp3",
+    "duration": 600,
+    "language": null,
+    "deity": null,
+    "description": "Peaceful ambient sound for meditation"
+  },
+  {
+    "id": "shri_yantra_mantra",
+    "name": "Shri Yantra Mantra",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2021/08/Om-mantra-chanting.mp3",
+    "duration": 300,
+    "language": "Sanskrit",
+    "deity": "Lakshmi",
+    "description": "Prosperity and abundance mantra"
+  },
+  {
+    "id": "gita_invocation",
+    "name": "Gita Invocation",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2021/08/Om-mantra-chanting.mp3",
+    "duration": 60,
+    "language": "Sanskrit",
+    "deity": "Krishna",
+    "description": "Prayer before reading Bhagavad Gita"
+  },
+  {
+    "id": "water_mantra",
+    "name": "Water Purification Mantra",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2021/08/Om-mantra-chanting.mp3",
+    "duration": 90,
+    "language": "Sanskrit",
+    "deity": "Varuna",
+    "description": "Mantra for water offering"
+  },
+  {
+    "id": "surya_mantra",
+    "name": "Surya Mantra",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2021/08/Om-mantra-chanting.mp3",
+    "duration": 120,
+    "language": "Sanskrit",
+    "deity": "Surya",
+    "description": "Sun salutation mantra"
+  },
+  {
+    "id": "water_flowing",
+    "name": "Water Flowing",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2021/08/Om-mantra-chanting.mp3",
+    "duration": 180,
+    "language": null,
+    "deity": null,
+    "description": "Ambient water sounds"
+  },
+  {
+    "id": "surya_namaskar_count",
+    "name": "Surya Namaskar Count",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2021/08/Om-mantra-chanting.mp3",
+    "duration": 600,
+    "language": "Sanskrit",
+    "deity": "Surya",
+    "description": "Guided counting for Sun Salutations"
+  },
+  {
+    "id": "pranayama_guide",
+    "name": "Pranayama Guide",
+    "url": "https://www.orangefreesounds.com/wp-content/uploads/2021/08/Om-mantra-chanting.mp3",
+    "duration": 600,
+    "language": "English",
+    "deity": null,
+    "description": "Guided breathing exercises"
+  }
+]
