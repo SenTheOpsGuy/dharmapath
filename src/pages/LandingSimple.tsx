@@ -418,17 +418,16 @@ export default function LandingSimple() {
             gap: '20px',
             opacity: 0.6
           }}>
-            <span style={{ animation: 'dharmaTransition 4s ease-in-out infinite' }}>⚡</span>
-            <span style={{ animation: 'dharmaTransition 4s ease-in-out infinite 1s' }}>🪷</span>
-            <span style={{ animation: 'dharmaTransition 4s ease-in-out infinite 2s' }}>⚡</span>
+            <span>⚡</span>
+            <span>🪷</span>
+            <span>⚡</span>
           </div>
           
           <div style={{ 
             fontSize: '60px', 
             marginBottom: '20px',
             filter: `drop-shadow(${Math.sin(mousePosition.x * 0.01) * 2}px ${Math.cos(mousePosition.y * 0.01) * 2}px 10px rgba(234, 88, 12, 0.3))`,
-            transition: 'filter 0.3s ease',
-            animation: 'dharmaTransition 6s ease-in-out infinite'
+            transition: 'filter 0.3s ease'
           }}>🕉️</div>
           <h1 style={{ 
             fontSize: '48px', 
@@ -493,24 +492,24 @@ export default function LandingSimple() {
 
           {/* Stats */}
           <div style={{ 
-            display: 'grid', 
-            gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
-            gap: '32px',
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            gap: '48px',
             marginTop: '60px',
-            maxWidth: '600px',
-            margin: '60px auto 0'
+            flexWrap: 'wrap'
           }}>
-            <div>
+            <div style={{ textAlign: 'center' }}>
               <div style={{ fontSize: '32px', fontWeight: 'bold', color: '#ea580c' }}>10K+</div>
-              <div style={{ color: '#6b7280' }}>Active Practitioners</div>
+              <div style={{ color: '#6b7280', whiteSpace: 'nowrap' }}>Active Practitioners</div>
             </div>
-            <div>
+            <div style={{ textAlign: 'center' }}>
               <div style={{ fontSize: '32px', fontWeight: 'bold', color: '#ea580c' }}>50K+</div>
-              <div style={{ color: '#6b7280' }}>Rituals Completed</div>
+              <div style={{ color: '#6b7280', whiteSpace: 'nowrap' }}>Rituals Completed</div>
             </div>
-            <div>
+            <div style={{ textAlign: 'center' }}>
               <div style={{ fontSize: '32px', fontWeight: 'bold', color: '#ea580c' }}>10</div>
-              <div style={{ color: '#6b7280' }}>Sacred Practices</div>
+              <div style={{ color: '#6b7280', whiteSpace: 'nowrap' }}>Sacred Practices</div>
             </div>
           </div>
         </div>
@@ -611,11 +610,11 @@ export default function LandingSimple() {
               gap: '20px',
               marginBottom: '20px'
             }}>
-              <div style={{ fontSize: '24px', animation: 'dharmaTransition 5s ease-in-out infinite' }}>🪷</div>
-              <div style={{ fontSize: '20px', animation: 'dharmaTransition 5s ease-in-out infinite 1s' }}>⚡</div>
-              <div style={{ fontSize: '28px', animation: 'dharmaTransition 5s ease-in-out infinite 2s' }}>🕉️</div>
-              <div style={{ fontSize: '20px', animation: 'dharmaTransition 5s ease-in-out infinite 3s' }}>⚡</div>
-              <div style={{ fontSize: '24px', animation: 'dharmaTransition 5s ease-in-out infinite 4s' }}>🪷</div>
+              <div style={{ fontSize: '24px' }}>🪷</div>
+              <div style={{ fontSize: '20px' }}>⚡</div>
+              <div style={{ fontSize: '28px' }}>🕉️</div>
+              <div style={{ fontSize: '20px' }}>⚡</div>
+              <div style={{ fontSize: '24px' }}>🪷</div>
             </div>
             
             <h2 style={{ 

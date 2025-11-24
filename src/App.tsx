@@ -1,7 +1,7 @@
-import LandingSimple from './pages/LandingSimple';
+import LandingMaximalist from './pages/LandingMaximalist';
 
 function App() {
-  return <LandingSimple />;
+  return <LandingMaximalist />;
 }
 
 export default App;

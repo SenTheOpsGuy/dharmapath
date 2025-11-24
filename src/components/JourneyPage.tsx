@@ -286,7 +286,7 @@ export default function JourneyPage({ product, journey, onBack, formatPrice, cur
               width: '4px',
               background: 'linear-gradient(180deg, #ea580c, #dc2626)',
               transform: 'translateX(-50%)',
-              zIndex: 1
+              zIndex: 0
             }}></div>
 
             {journey.steps.map((step, index) => (
@@ -323,7 +323,9 @@ export default function JourneyPage({ product, journey, onBack, formatPrice, cur
                   width: index % 2 === 0 ? '45%' : 'auto',
                   marginLeft: index % 2 === 0 ? '0' : 'auto',
                   marginRight: index % 2 === 0 ? 'auto' : '0',
-                  textAlign: index % 2 === 0 ? 'right' : 'left'
+                  textAlign: index % 2 === 0 ? 'right' : 'left',
+                  position: 'relative',
+                  zIndex: 3
                 }}>
                   <div style={{
                     backgroundColor: '#fef7ed',
